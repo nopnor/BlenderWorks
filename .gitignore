@@ -1,0 +1,21 @@
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Binary benchmark task inputs (hosted on Hugging Face: rentianfei122/BlenderWorks)
+tasks/*/inputs/
+
+# Local evaluation submissions & outputs
+submissions/
+eval_outputs/

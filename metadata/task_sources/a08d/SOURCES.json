@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://www.apollojournals.org/alsj/a17/a17lsp-HSI208994.pdf",
+    "license": "Public domain: United States government-authored mission procedure or NASA scientific report (17 USC 105).",
+    "pages": [
+      "procedure_224.png",
+      "photo_data_225.png"
+    ],
+    "rights_reference": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "url": "https://www.apollojournals.org/alsj/a17/as17psr.pdf",
+    "license": "Public domain: United States government-authored mission procedure or NASA scientific report (17 USC 105).",
+    "pages": [
+      "equipment_4_3.png"
+    ],
+    "rights_reference": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  }
+]
